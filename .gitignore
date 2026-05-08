@@ -1,0 +1,33 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Environment — contains your HuggingFace token, never commit this
+.env
+
+# Job state — runtime file, not needed in git
+.audio_transcriber/
+
+# Audio files — large binaries
+*.mp3
+*.aac
+*.m4a
+*.wav
+*.flac
+*.ogg
+
+# Transcript outputs
+/tmp/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
